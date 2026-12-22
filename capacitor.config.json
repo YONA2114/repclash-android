@@ -1,0 +1,37 @@
+{
+  "appId": "com.repclash.app",
+  "appName": "REPCLASH",
+  "webDir": "www",
+  "backgroundColor": "#09090B",
+  "server": {
+    "url": "https://repclash-eight.vercel.app",
+    "cleartext": false,
+    "androidScheme": "https",
+    "errorPath": "index.html",
+    "allowNavigation": [
+      "repclash-eight.vercel.app",
+      "waydxtweayxofzzhkbxe.supabase.co",
+      "cdn.jsdelivr.net",
+      "storage.googleapis.com"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#09090B",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#09090B",
+      "overlaysWebView": false
+    },
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#09090B",
+      "showSpinner": true,
+      "spinnerColor": "#C8FF00",
+      "androidScaleType": "CENTER_INSIDE"
+    }
+  }
+}
