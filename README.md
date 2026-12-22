@@ -1,9 +1,15 @@
 # REPCLASH — Android App (Capacitor)
 
-Native Android wrapper for [REPCLASH — AI Motion Fitness Battle Arena](https://repclash-eight.vercel.app), built with **Capacitor**.
+Native Android app for [REPCLASH — AI Motion Fitness Battle Arena](https://repclash-eight.vercel.app), built with **Capacitor 9**.
 
+## Direct APK Download
+- **Latest APK (1-Click Download)**: [Download `REPCLASH.apk`](https://github.com/YONA2114/repclash-android/releases/latest/download/REPCLASH.apk)
+- **In-Repo Copy**: [`REPCLASH.apk`](./REPCLASH.apk)
+- **Releases Page**: [All Releases](https://github.com/YONA2114/repclash-android/releases)
+
+## Links
+- **Live Website**: [https://repclash-eight.vercel.app](https://repclash-eight.vercel.app)
 - **Web App Repo**: [YONA2114/repclash](https://github.com/YONA2114/repclash)
-- **Live Backend / UI**: [https://repclash-eight.vercel.app](https://repclash-eight.vercel.app)
 - **Package ID**: `com.repclash.app`
 
 ## Features
@@ -11,19 +17,13 @@ Native Android wrapper for [REPCLASH — AI Motion Fitness Battle Arena](https:/
 - Runtime **Camera permission** prompt for real-time **MediaPipe Pose** squat & sit-up tracking
 - **Keep Screen On** (`FLAG_KEEP_SCREEN_ON`) so the display never sleeps mid-set
 - Offline fallback retry card when launching without connectivity
-- Live updates automatically from `https://repclash-eight.vercel.app` (no APK rebuild needed for web/matchmaking changes)
+- Live updates automatically from `https://repclash-eight.vercel.app`
 
-## Download or Build the APK
-
-### Option 1: GitHub Actions (No Local Setup)
-Every push to `main` runs `.github/workflows/android-build.yml`, compiles the debug APK using Java 21 + Android SDK, and uploads **`REPCLASH-debug-apk`** under **Actions → latest workflow run → Artifacts**.
-
-### Option 2: Android Studio
-1. Open the `android/` folder in Android Studio.
-2. Wait for Gradle Sync to finish.
-3. Click **Build → Build Bundle(s) / APK(s) → Build APK(s)** (or run `./gradlew assembleDebug` inside `android/`).
+## Building Locally (Android Studio)
+1. Open `android/` in Android Studio and let Gradle sync.
+2. Run **Build → Build Bundle(s) / APK(s) → Build APK(s)** or `./gradlew assembleDebug`.
 
 ## Note on Google Sign-In on Android
 Google blocks standard OAuth inside embedded Android WebViews (`disallowed_useragent`).
-- To sign in with Google on Android right now with full native support, install **REPCLASH as a PWA** directly from Chrome (`https://repclash-eight.vercel.app` → Menu → **Install app** / **Add to Home screen**).
-- Inside the standalone Capacitor APK, Guest battles, MediaPipe camera tracking, Train Lab, Challenges, and Global Leaderboard browsing work natively out of the box; adding Chrome Custom Tabs (`@capacitor/browser`) + an Android App Link (`com.repclash.app://auth/callback`) enables native Google Sign-In in the APK too.
+- For instant Google Sign-In on Android, open [https://repclash-eight.vercel.app](https://repclash-eight.vercel.app) in Chrome and tap **Install App** (PWA).
+- Inside the standalone APK, Guest battles, MediaPipe camera tracking, Train Lab, Challenges, and Global Leaderboard browsing work natively out of the box.
